@@ -11,7 +11,8 @@ import type { LegalDoc } from "./types";
  * custom EULA is used instead of Apple's standard one. Sections 12–14 cover
  * App Store Review Guideline 1.2 (user-generated content), section 11 covers
  * the salon subscription, billed through Stripe on the web (lifecycle section
- * 6), and section 7 covers Guideline 5.1.1(v) (account deletion).
+ * 6), section 10.1 covers Gift Cards and their 14-day right of withdrawal
+ * (GFT-017), and section 7 covers Guideline 5.1.1(v) (account deletion).
  */
 export const termsDoc: LegalDoc = {
   en: `## 1. Who we are
@@ -111,9 +112,17 @@ Salons must likewise honour confirmed bookings. A Salon that repeatedly cancels 
 ## 10. Prices and payment for Salon Services
 
 - Prices shown for Salon Services are set by the Salon and are indicative. The price actually payable is the one agreed with the Salon.
-- Clients do not pay for Salon Services through the Service. Payment is made directly to the Salon, at the Salon, by whatever means the Salon accepts.
+- Clients do not pay for Salon Services through the Service, apart from Gift Cards (section 10.1). Payment is made directly to the Salon, at the Salon, by whatever means the Salon accepts.
 - We do not process, hold or refund payments for Salon Services, and we do not issue invoices or receipts for them. The Salon does.
 - The Service is free of charge for Clients.
+
+### 10.1 Gift Cards
+
+- A Salon can sell its own Gift Cards through the Service. The Salon is the seller. Your payment goes through Stripe to the Salon, and Pieraksts does not hold it.
+- Before you pay, you see the price, the value, the validity and the Salon's Gift Card rules.
+- You may withdraw from the purchase within 14 days of the day you bought the Gift Card. Tell the Salon, or write to us and we will pass your request on. The Salon refunds the price you paid within 14 days of your request, to the same payment method. If you have already used part of the Gift Card, the Salon refunds the unused part.
+- After 14 days, a refund is at the Salon's discretion, and it covers only the unused part of the price paid.
+- An expired Gift Card cannot be used or refunded. The Salon may extend its validity.
 
 ## 11. Salon subscriptions
 
@@ -368,9 +377,17 @@ Arī Saloniem ir jāievēro apstiprinātie pieraksti. Salons, kas atkārtoti īs
 ## 10. Cenas un norēķini par Salona pakalpojumiem
 
 - Salona pakalpojumu cenas nosaka Salons, un tās ir informatīvas. Faktiski maksājamā cena ir tā, par ko vienojies ar Salonu.
-- Klienti par Salona pakalpojumiem caur Pakalpojumu nemaksā. Samaksa tiek veikta tieši Salonam, uz vietas salonā, ar Salona pieņemtajiem maksāšanas līdzekļiem.
+- Klienti par Salona pakalpojumiem caur Pakalpojumu nemaksā, izņemot dāvanu kartes (10.1. sadaļa). Samaksa tiek veikta tieši Salonam, uz vietas salonā, ar Salona pieņemtajiem maksāšanas līdzekļiem.
 - Mēs neapstrādājam, neuzglabājam un neatmaksājam maksājumus par Salona pakalpojumiem un neizrakstām par tiem rēķinus vai čekus. To dara Salons.
 - Klientiem Pakalpojums ir bez maksas.
+
+### 10.1 Dāvanu kartes
+
+- Salons var pārdot savas dāvanu kartes caur Pakalpojumu. Pārdevējs ir Salons. Tavs maksājums caur Stripe nonāk Salonam, un Pieraksts to neuzglabā.
+- Pirms maksājuma Tu redzi cenu, vērtību, derīguma termiņu un Salona dāvanu karšu noteikumus.
+- Tev ir tiesības atteikties no pirkuma 14 dienu laikā no dāvanu kartes iegādes dienas. Paziņo par to Salonam vai raksti mums, un mēs nodosim Tavu pieprasījumu Salonam. Salons 14 dienu laikā no pieprasījuma saņemšanas atmaksā samaksāto cenu ar to pašu maksāšanas līdzekli, ar kuru maksāji. Ja daļu dāvanu kartes jau esi izmantojis, Salons atmaksā neizmantoto daļu.
+- Pēc 14 dienām atmaksa ir Salona ziņā, un tā aptver tikai samaksātās cenas neizmantoto daļu.
+- Dāvanu karti, kurai beidzies derīguma termiņš, nevar izmantot vai atmaksāt. Salons var tās derīguma termiņu pagarināt.
 
 ## 11. Salonu abonementi
 
