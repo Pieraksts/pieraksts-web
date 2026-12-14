@@ -45,7 +45,7 @@ Before the last confirmation, you can withdraw the request. Choose Keep my accou
 
 - Your profile: name, display name, email, phone number and profile photograph.
 - Your login credentials and authentication records.
-- Your bookings and your booking history, including any notes attached to them.
+- Your name, phone number and notes on your bookings, and your booking history in the app.
 - Reviews and ratings you published.
 - Photographs you uploaded.
 - Your push notification tokens, so notifications stop immediately.
@@ -83,6 +83,7 @@ A small amount of data survives deletion, mostly because the law requires it or 
 - Accounting records for salon subscriptions and invoices — 5 years, as required by the Latvian Accounting Law. We cannot delete these earlier.
 - If you are a salon owner, we keep the salon records listed in section 3 for 5 years. Nobody can open them in the app.
 - Records of moderation decisions where your account was restricted for a serious breach — 2 years, so that a banned user cannot simply register again.
+- Your past visits, in the salon's own records: the date, time, service and price, with no name, phone number or note. The salon sees "Deleted client".
 - Aggregated and anonymised statistics, such as how many bookings were made in a month. These contain nothing that can be traced back to you.
 - Backups, until they are overwritten on their normal rotation, which takes up to 30 days.
 
@@ -148,7 +149,7 @@ Līdz pēdējam apstiprinājumam pieprasījumu vari atsaukt. Izvēlies Paturēt 
 
 - Tavs profils: vārds, attēlotais vārds, e-pasts, tālruņa numurs un profila fotoattēls.
 - Piekļuves dati un autentifikācijas ieraksti.
-- Tavi pieraksti un pierakstu vēsture, tostarp tiem pievienotās piezīmes.
+- Tavs vārds, tālruņa numurs un piezīmes pie pierakstiem, kā arī Tava pierakstu vēsture lietotnē.
 - Tavas publicētās atsauksmes un vērtējumi.
 - Tavi augšupielādētie fotoattēli.
 - Push paziņojumu tokeni, tāpēc paziņojumi pārstāj nākt uzreiz.
@@ -186,6 +187,7 @@ Neliela daļa datu dzēšanu pārdzīvo — galvenokārt tāpēc, ka to prasa no
 - Grāmatvedības ieraksti par salonu abonementiem un rēķiniem — 5 gadus, kā to nosaka Grāmatvedības likums. Ātrāk tos dzēst nevaram.
 - Ja esi salona īpašnieks, 3. sadaļā uzskaitītos salona ierakstus glabājam 5 gadus. Lietotnē tos neviens nevar atvērt.
 - Ieraksti par moderācijas lēmumiem, ja konts ticis ierobežots par smagu pārkāpumu — 2 gadus, lai izslēgts lietotājs nevarētu vienkārši reģistrēties no jauna.
+- Tavi iepriekšējie apmeklējumi salona uzskaitē: datums, laiks, pakalpojums un cena, bez vārda, tālruņa numura un piezīmēm. Salons redz "Dzēsts klients".
 - Apkopota un anonimizēta statistika, piemēram, cik pierakstu veikti mēnesī. Tajā nav nekā, ko varētu saistīt ar Tevi.
 - Rezerves kopijas, līdz tās tiek pārrakstītas parastajā rotācijā, kas aizņem līdz 30 dienām.
 
