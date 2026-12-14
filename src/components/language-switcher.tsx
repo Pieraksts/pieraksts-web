@@ -33,7 +33,8 @@ export function LanguageSwitcher() {
             disabled={active || isPending}
             onClick={() =>
               startTransition(() => {
-                router.replace(pathname, { locale: l });
+                // The return pages carry the app link in the query.
+                router.replace(pathname + window.location.search, { locale: l });
               })
             }
             className={cn(

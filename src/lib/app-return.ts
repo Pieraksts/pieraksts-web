@@ -12,9 +12,7 @@
  * The backend's `isAllowedAppReturnUrl` in
  * `supabase/functions/_shared/provider-return-url.ts` makes the same check.
  * Both ends check, because either one alone would be a single point of failure
- * on a page a payment provider can link to. The backend adds `pieraksts:` in
- * the Client purchase ticket (client#558); until then it sends no Client App
- * link, so the Gift Card pages show the manual block.
+ * on a page a payment provider can link to.
  */
 
 export const APP_RETURN_QUERY_PARAM = "app_return";
