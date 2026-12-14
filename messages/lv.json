@@ -107,28 +107,28 @@
       "title": "Maksājuma veids ir saņemts",
       "body": "Paldies. Maksājuma veids ir saņemts. Bezmaksas periodā maksa netiek ieturēta.",
       "nextStep": "Abonementa statuss lietotnē atjaunosies, tiklīdz maksājumu pakalpojums to apstiprinās.",
-      "nextStepManual": "Atveriet Pieraksts Business lietotni, lai turpinātu. Abonementa statuss tur atjaunosies, tiklīdz maksājumu pakalpojums to apstiprinās."
+      "nextStepManual": "Atver Pieraksts Business lietotni, lai turpinātu. Abonementa statuss tur atjaunosies, tiklīdz maksājumu pakalpojums to apstiprinās."
     },
     "cancelled": {
       "title": "Maksājums netika pabeigts",
       "body": "Maksa netika ieturēta un nekas nemainījās.",
-      "nextStep": "Lietotnē varat sākt maksājumu no jauna, kad būsiet gatavs.",
-      "nextStepManual": "Atveriet Pieraksts Business lietotni, lai turpinātu. Maksājumu varat sākt no jauna, kad būsiet gatavs."
+      "nextStep": "Lietotnē vari sākt maksājumu no jauna jebkurā laikā.",
+      "nextStepManual": "Atver Pieraksts Business lietotni, lai turpinātu. Maksājumu vari sākt no jauna jebkurā laikā."
     },
     "openApp": "Atvērt Pieraksts Business lietotni"
   },
   "payouts": {
     "return": {
-      "title": "Pārbaudiet izmaksu kontu lietotnē",
+      "title": "Pārbaudi izmaksu kontu lietotnē",
       "body": "Lietotnē redzams izmaksu konta statuss un dati, kas vēl trūkst.",
-      "nextStep": "Ja kādi dati trūkst, turpiniet iestatīšanu lietotnē.",
-      "nextStepManual": "Atveriet Pieraksts Business lietotni, lai redzētu izmaksu konta statusu. Ja kādi dati trūkst, turpiniet iestatīšanu tur."
+      "nextStep": "Ja kādi dati trūkst, turpini iestatīšanu lietotnē.",
+      "nextStepManual": "Atver Pieraksts Business lietotni, lai redzētu izmaksu konta statusu. Ja kādi dati trūkst, turpini iestatīšanu tur."
     },
     "refresh": {
       "title": "Šī iestatīšanas saite vairs nedarbojas",
-      "body": "Iestatīšanas saite darbojas tikai vienu reizi un īsu laiku. Ar jaunu saiti varat turpināt no vietas, kur apstājāties.",
+      "body": "Iestatīšanas saite darbojas tikai vienu reizi un īsu laiku. Ar jaunu saiti vari turpināt no vietas, kur apstājies.",
       "nextStep": "Kad lietotne atvērsies, tā pieprasīs jaunu saiti.",
-      "nextStepManual": "Atveriet Pieraksts Business lietotni un turpiniet izmaksu iestatīšanu, lai saņemtu jaunu saiti."
+      "nextStepManual": "Atver Pieraksts Business lietotni un turpini izmaksu iestatīšanu, lai saņemtu jaunu saiti."
     },
     "openApp": "Atvērt Pieraksts Business lietotni"
   },
@@ -136,14 +136,14 @@
     "return": {
       "title": "Paldies par pirkumu",
       "body": "Dāvanu karte tiks nosūtīta e-pastā, kad maksājums būs apstiprināts.",
-      "nextStep": "E-pastā būs dāvanu karte PDF formātā, ko varat izdrukāt.",
-      "nextStepManual": "Atveriet Pieraksts lietotni, lai turpinātu. Dāvanu karte tiks nosūtīta e-pastā, kad maksājums būs apstiprināts."
+      "nextStep": "E-pastā būs dāvanu karte PDF formātā, ko vari izdrukāt.",
+      "nextStepManual": "Atver Pieraksts lietotni, lai turpinātu. Dāvanu karte tiks nosūtīta e-pastā, kad maksājums būs apstiprināts."
     },
     "cancelled": {
       "title": "Maksājums netika pabeigts",
       "body": "Maksa netika ieturēta, un dāvanu karte netika nopirkta.",
-      "nextStep": "Lietotnē varat mēģināt vēlreiz.",
-      "nextStepManual": "Atveriet Pieraksts lietotni, lai mēģinātu vēlreiz."
+      "nextStep": "Lietotnē vari mēģināt vēlreiz.",
+      "nextStepManual": "Atver Pieraksts lietotni, lai mēģinātu vēlreiz."
     },
     "openApp": "Atvērt Pieraksts lietotni"
   },
