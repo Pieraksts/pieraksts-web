@@ -83,7 +83,8 @@ A small amount of data survives deletion, mostly because the law requires it or 
 - Accounting records for salon subscriptions and invoices — 5 years, as required by the Latvian Accounting Law. We cannot delete these earlier.
 - If you are a salon owner, we keep the salon records listed in section 3 for 5 years. Nobody can open them in the app.
 - Records of moderation decisions where your account was restricted for a serious breach — 2 years, so that a banned user cannot simply register again.
-- Your past visits, in the salon's own records: the date, time, service and price, with no name, phone number or note. The salon sees "Deleted client".
+- Past visits you booked in the app, in the salon's own records: the date, time, service and price, with no name, phone number or note. The salon sees "Deleted client".
+- Bookings that a salon wrote down itself, for example after you called. They are the salon's own records and are not linked to your account, so your name and phone number stay in them. Ask the salon to delete them.
 - Aggregated and anonymised statistics, such as how many bookings were made in a month. These contain nothing that can be traced back to you.
 - Backups, until they are overwritten on their normal rotation, which takes up to 30 days.
 
@@ -187,7 +188,8 @@ Neliela daļa datu dzēšanu pārdzīvo — galvenokārt tāpēc, ka to prasa no
 - Grāmatvedības ieraksti par salonu abonementiem un rēķiniem — 5 gadus, kā to nosaka Grāmatvedības likums. Ātrāk tos dzēst nevaram.
 - Ja esi salona īpašnieks, 3. sadaļā uzskaitītos salona ierakstus glabājam 5 gadus. Lietotnē tos neviens nevar atvērt.
 - Ieraksti par moderācijas lēmumiem, ja konts ticis ierobežots par smagu pārkāpumu — 2 gadus, lai izslēgts lietotājs nevarētu vienkārši reģistrēties no jauna.
-- Tavi iepriekšējie apmeklējumi salona uzskaitē: datums, laiks, pakalpojums un cena, bez vārda, tālruņa numura un piezīmēm. Salons redz "Dzēsts klients".
+- Iepriekšējie apmeklējumi, kurus pieteici lietotnē, salona uzskaitē: datums, laiks, pakalpojums un cena, bez vārda, tālruņa numura un piezīmēm. Salons redz "Dzēsts klients".
+- Pieraksti, kurus salons ierakstīja pats, piemēram, pēc Tava zvana. Tie ir salona ieraksti un nav saistīti ar Tavu kontu, tāpēc Tavs vārds un tālruņa numurs tajos paliek. Lūdz salonam tos izdzēst.
 - Apkopota un anonimizēta statistika, piemēram, cik pierakstu veikti mēnesī. Tajā nav nekā, ko varētu saistīt ar Tevi.
 - Rezerves kopijas, līdz tās tiek pārrakstītas parastajā rotācijā, kas aizņem līdz 30 dienām.
 

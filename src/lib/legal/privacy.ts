@@ -139,7 +139,7 @@ You may ask us for details of the safeguards in place by writing to ${COMPANY.pr
 ## 8. How long we keep it
 
 - Account and profile data — for as long as your account exists, then deleted when you delete the account.
-- Bookings and booking history — for as long as your account exists. When you delete the account, we erase your name, phone number and notes from them. The salon keeps the visit (date, time, service and price) with nothing that shows it was yours.
+- Bookings and booking history — for as long as your account exists. When you delete the account, we erase your name, phone number and notes from the bookings you made in the app. The salon keeps the visit (date, time, service and price) with nothing that shows it was yours.
 - Reviews and ratings — until you delete them or delete your account.
 - Booking notes containing health information — deleted 12 months after the appointment, or sooner if you delete them.
 - Reports, blocks and moderation records — 2 years from the decision, so that repeat behaviour can be identified.
@@ -173,7 +173,7 @@ If you believe we have handled your data wrongly, please tell us first so that w
 
 ## 10. Deleting your account and your data
 
-You can delete your account at any time in the app, under your profile settings. This is a full deletion, not a deactivation: your profile, credentials, reviews and photographs are removed from our live systems, your name, phone number and notes are erased from your bookings, future bookings are cancelled, and the salons concerned are told only that the booking is cancelled.
+You can delete your account at any time in the app, under your profile settings. This is a full deletion, not a deactivation: your profile, credentials, reviews and photographs are removed from our live systems, your name, phone number and notes are erased from the bookings you made in the app, future bookings are cancelled, and the salons concerned are told only that the booking is cancelled.
 
 We keep only what the law obliges us to keep, principally accounting records for salon subscriptions, and we delete that at the end of the statutory period. One exception applies to salon owners. When a salon owner deletes the account, we keep the salon records listed in section 8 for 5 years. Backups are overwritten within 30 days.
 
@@ -340,7 +340,7 @@ Informāciju par piemērotajiem aizsardzības pasākumiem vari lūgt, rakstot uz
 ## 8. Cik ilgi datus glabājam
 
 - Konta un profila dati — kamēr pastāv konts; tiek dzēsti, dzēšot kontu.
-- Pieraksti un pierakstu vēsture — kamēr pastāv konts. Kad dzēs kontu, mēs no tiem izdzēšam Tavu vārdu, tālruņa numuru un piezīmes. Salonam paliek apmeklējums (datums, laiks, pakalpojums un cena) bez norādes, ka tas bija Tavs.
+- Pieraksti un pierakstu vēsture — kamēr pastāv konts. Kad dzēs kontu, mēs izdzēšam Tavu vārdu, tālruņa numuru un piezīmes no pierakstiem, kurus veici lietotnē. Salonam paliek apmeklējums (datums, laiks, pakalpojums un cena) bez norādes, ka tas bija Tavs.
 - Atsauksmes un vērtējumi — līdz tos dzēs pats vai dzēsīsi kontu.
 - Pierakstu piezīmes ar veselības informāciju — dzēstas 12 mēnešus pēc pieraksta vai agrāk, ja tās dzēs pats.
 - Ziņojumi, bloķējumi un moderācijas ieraksti — 2 gadus no lēmuma, lai varētu konstatēt atkārtotus pārkāpumus.
@@ -374,7 +374,7 @@ Ja uzskati, ka esam apstrādājuši Tavus datus nepareizi, lūdzu, vispirms pasa
 
 ## 10. Konta un datu dzēšana
 
-Kontu jebkurā laikā vari dzēst lietotnē, sadaļā Profils. Tā ir pilnīga dzēšana, nevis deaktivizēšana: profils, piekļuves dati, atsauksmes un fotoattēli tiek izņemti no mūsu darba sistēmām, no pierakstiem tiek izdzēsts Tavs vārds, tālruņa numurs un piezīmes, nākotnes pieraksti tiek atcelti, un attiecīgajiem saloniem tiek paziņots tikai tas, ka pieraksts ir atcelts.
+Kontu jebkurā laikā vari dzēst lietotnē, sadaļā Profils. Tā ir pilnīga dzēšana, nevis deaktivizēšana: profils, piekļuves dati, atsauksmes un fotoattēli tiek izņemti no mūsu darba sistēmām, no lietotnē veiktajiem pierakstiem tiek izdzēsts Tavs vārds, tālruņa numurs un piezīmes, nākotnes pieraksti tiek atcelti, un attiecīgajiem saloniem tiek paziņots tikai tas, ka pieraksts ir atcelts.
 
 Mēs saglabājam tikai to, kas mums jāglabā normatīvo aktu dēļ, galvenokārt grāmatvedības ierakstus par salonu abonementiem, un dzēšam tos pēc likumā noteiktā termiņa beigām. Salonu īpašniekiem ir viens izņēmums. Kad salona īpašnieks dzēš kontu, 8. sadaļā minētos salona ierakstus glabājam 5 gadus. Rezerves kopijas tiek pārrakstītas 30 dienu laikā.
 
