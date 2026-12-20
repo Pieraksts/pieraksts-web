@@ -40,7 +40,7 @@ This policy covers the Pieraksts mobile application, the website at ${COMPANY.do
 
 - your email address and account identifier held in our authentication system;
 - your first name, last name and display name;
-- your phone number, where you provide one;
+- your phone number, which we ask for when you book;
 - your role on the platform (client, salon staff, salon owner) and whether you have finished onboarding;
 - your profile photograph, if you upload one;
 - your language preference and notification settings.
@@ -48,7 +48,7 @@ This policy covers the Pieraksts mobile application, the website at ${COMPANY.do
 ### 3.2 Booking data
 
 - the salon, service and staff member for each booking;
-- the client's name and, if given, phone number;
+- the client's name and phone number. A booking in the app needs a phone number, so the salon can call the client if something changes;
 - free-text notes attached to a booking, which may include information you choose to share about allergies, sensitivities or preferences;
 - the date, time, status and origin of the booking;
 - the booking's event history: created, changed, cancelled, completed, or recorded as a no-show.
@@ -124,7 +124,7 @@ We share personal data with the processors below, each under a written data proc
 - Our transactional email provider — delivery of booking, account and waitlist email.
 - Apple Maps and the device's own location services — rendering maps and resolving your position on the device.
 
-We also share data with salons, but only what they need: a salon sees the bookings made with it and the client details attached to those bookings. Other clients never see your account data; other users see only what you deliberately publish, such as a review.
+We also share data with salons, but only what they need: a salon sees the bookings made with it and the client details attached to those bookings, which are the name, the phone number and any note. Other clients never see your account data; other users see only what you deliberately publish, such as a review.
 
 We may disclose data to professional advisers, auditors, or to a public authority or court where the law requires it. If the business is sold or restructured, data may transfer to the acquirer, who will remain bound by this policy or one at least as protective.
 
@@ -139,7 +139,7 @@ You may ask us for details of the safeguards in place by writing to ${COMPANY.pr
 ## 8. How long we keep it
 
 - Account and profile data — for as long as your account exists, then deleted when you delete the account.
-- Bookings and booking history — for as long as your account exists, then deleted when you delete the account.
+- Bookings and booking history — for as long as your account exists. When you delete the account, we erase your name, phone number and notes from the bookings you made in the app. The salon keeps the visit (date, time, service and price) with nothing that shows it was yours.
 - Reviews and ratings — until you delete them or delete your account.
 - Booking notes containing health information — deleted 12 months after the appointment, or sooner if you delete them.
 - Reports, blocks and moderation records — 2 years from the decision, so that repeat behaviour can be identified.
@@ -173,7 +173,7 @@ If you believe we have handled your data wrongly, please tell us first so that w
 
 ## 10. Deleting your account and your data
 
-You can delete your account at any time in the app, under your profile settings. This is a full deletion, not a deactivation: your profile, credentials, bookings, notes, reviews and photographs are removed from our live systems, future bookings are cancelled, and the salons concerned are told only that the booking is cancelled.
+You can delete your account at any time in the app, under your profile settings. This is a full deletion, not a deactivation: your profile, credentials, reviews and photographs are removed from our live systems, your name, phone number and notes are erased from the bookings you made in the app, future bookings are cancelled, and the salons concerned are told only that the booking is cancelled.
 
 We keep only what the law obliges us to keep, principally accounting records for salon subscriptions, and we delete that at the end of the statutory period. One exception applies to salon owners. When a salon owner deletes the account, we keep the salon records listed in section 8 for 5 years. Backups are overwritten within 30 days.
 
@@ -241,7 +241,7 @@ ${COMPANY.legalName} ir šajā politikā aprakstīto personas datu pārzinis.
 
 - e-pasta adrese un konta identifikators mūsu autentifikācijas sistēmā;
 - vārds, uzvārds un attēlotais vārds;
-- tālruņa numurs, ja to esi norādījis;
+- tālruņa numurs, ko prasām, kad veic pierakstu;
 - loma platformā (klients, salona darbinieks, salona īpašnieks) un onboarding statuss;
 - profila fotoattēls, ja to esi augšupielādējis;
 - valodas izvēle un paziņojumu iestatījumi.
@@ -249,7 +249,7 @@ ${COMPANY.legalName} ir šajā politikā aprakstīto personas datu pārzinis.
 ### 3.2 Pierakstu dati
 
 - salons, pakalpojums un darbinieks katram pierakstam;
-- klienta vārds un, ja norādīts, tālruņa numurs;
+- klienta vārds un tālruņa numurs. Pierakstam lietotnē tālruņa numurs ir vajadzīgs, lai salons var piezvanīt klientam, ja kaut kas mainās;
 - brīvā teksta piezīmes pie pieraksta, kurās vari norādīt informāciju par alerģijām, jutīgumu vai vēlmēm;
 - pieraksta datums, laiks, statuss un izcelsme;
 - pieraksta notikumu vēsture: izveidots, mainīts, atcelts, pabeigts vai atzīmēts kā neierašanās.
@@ -325,7 +325,7 @@ Personas datus nododam turpmāk minētajiem apstrādātājiem, katram uz rakstis
 - Mūsu transakciju e-pasta pakalpojuma sniedzējs — pierakstu, konta un gaidītāju saraksta e-pastu piegāde.
 - Apple Maps un ierīces atrašanās vietas pakalpojumi — karšu attēlošana un pozīcijas noteikšana ierīcē.
 
-Datus nododam arī saloniem, bet tikai tos, kas tiem nepieciešami: salons redz pie tā veiktos pierakstus un ar tiem saistītos klienta datus. Citi klienti nekad neredz Tava konta datus; citi lietotāji redz tikai to, ko apzināti publicē, piemēram, atsauksmi.
+Datus nododam arī saloniem, bet tikai tos, kas tiem nepieciešami: salons redz pie tā veiktos pierakstus un ar tiem saistītos klienta datus, proti, vārdu, tālruņa numuru un piezīmi, ja tāda ir. Citi klienti nekad neredz Tava konta datus; citi lietotāji redz tikai to, ko apzināti publicē, piemēram, atsauksmi.
 
 Datus varam izpaust profesionāliem konsultantiem, revidentiem vai valsts iestādei un tiesai, ja to prasa normatīvie akti. Uzņēmuma pārdošanas vai pārstrukturēšanas gadījumā dati var tikt nodoti ieguvējam, kuram paliks saistoša šī vai vismaz līdzvērtīgi aizsargājoša politika.
 
@@ -340,7 +340,7 @@ Informāciju par piemērotajiem aizsardzības pasākumiem vari lūgt, rakstot uz
 ## 8. Cik ilgi datus glabājam
 
 - Konta un profila dati — kamēr pastāv konts; tiek dzēsti, dzēšot kontu.
-- Pieraksti un pierakstu vēsture — kamēr pastāv konts; tiek dzēsti, dzēšot kontu.
+- Pieraksti un pierakstu vēsture — kamēr pastāv konts. Kad dzēs kontu, mēs izdzēšam Tavu vārdu, tālruņa numuru un piezīmes no pierakstiem, kurus veici lietotnē. Salonam paliek apmeklējums (datums, laiks, pakalpojums un cena) bez norādes, ka tas bija Tavs.
 - Atsauksmes un vērtējumi — līdz tos dzēs pats vai dzēsīsi kontu.
 - Pierakstu piezīmes ar veselības informāciju — dzēstas 12 mēnešus pēc pieraksta vai agrāk, ja tās dzēs pats.
 - Ziņojumi, bloķējumi un moderācijas ieraksti — 2 gadus no lēmuma, lai varētu konstatēt atkārtotus pārkāpumus.
@@ -374,7 +374,7 @@ Ja uzskati, ka esam apstrādājuši Tavus datus nepareizi, lūdzu, vispirms pasa
 
 ## 10. Konta un datu dzēšana
 
-Kontu jebkurā laikā vari dzēst lietotnē, sadaļā Profils. Tā ir pilnīga dzēšana, nevis deaktivizēšana: profils, piekļuves dati, pieraksti, piezīmes, atsauksmes un fotoattēli tiek izņemti no mūsu darba sistēmām, nākotnes pieraksti tiek atcelti, un attiecīgajiem saloniem tiek paziņots tikai tas, ka pieraksts ir atcelts.
+Kontu jebkurā laikā vari dzēst lietotnē, sadaļā Profils. Tā ir pilnīga dzēšana, nevis deaktivizēšana: profils, piekļuves dati, atsauksmes un fotoattēli tiek izņemti no mūsu darba sistēmām, no lietotnē veiktajiem pierakstiem tiek izdzēsts Tavs vārds, tālruņa numurs un piezīmes, nākotnes pieraksti tiek atcelti, un attiecīgajiem saloniem tiek paziņots tikai tas, ka pieraksts ir atcelts.
 
 Mēs saglabājam tikai to, kas mums jāglabā normatīvo aktu dēļ, galvenokārt grāmatvedības ierakstus par salonu abonementiem, un dzēšam tos pēc likumā noteiktā termiņa beigām. Salonu īpašniekiem ir viens izņēmums. Kad salona īpašnieks dzēš kontu, 8. sadaļā minētos salona ierakstus glabājam 5 gadus. Rezerves kopijas tiek pārrakstītas 30 dienu laikā.
 
